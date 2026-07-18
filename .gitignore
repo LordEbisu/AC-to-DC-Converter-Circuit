@@ -1,0 +1,12 @@
+# Kicad backups and cache
+*.bak
+*.tmp
+*.kicad_prl
+*.lck
+sym-lib-table-bak
+fp-lib-table-bak
+
+# OS / editor junk
+.Ds_Store
+Thumbs.db
+__pycache__/

@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "TB002_500_02BE") (type "KiCad") (uri "${KIPRJMOD}/TB002_500_02BE") (options "") (descr ""))
+)
